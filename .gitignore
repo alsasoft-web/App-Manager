@@ -1,0 +1,6 @@
+.trash/
+node_modules
+out
+.next
+src-tauri/target
+src-tauri/Cargo.lock
